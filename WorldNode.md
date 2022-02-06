@@ -68,6 +68,10 @@ type WorldNodeOptions<Events extends WorldNodeEvents> = (CanvasNodeOptions<Event
 /**
  * Class of physical world nodes
  * that contain and update body nodes.
+ * (Note that inside a world node,
+ * the positions of body nodes
+ * are represented by their `offset`,
+ * relative to the world node.)
  */
 class WorldNode<Events extends WorldNodeEvents = WorldNodeEvents> extends CanvasNode<Events> {
 
