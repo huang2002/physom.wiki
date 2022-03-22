@@ -142,6 +142,12 @@ type BodyNodeOptions<Events extends BodyNodeEvents> = (PolygonNodeOptions<Events
      */
     staticFriction: number;
     /**
+     * The coefficient of air friction
+     * that constantly slows down the object.
+     * @default 0
+     */
+    airFriction: number;
+    /**
      * The density of the object.
      * (This affects the mass of the object.)
      * @default 1
@@ -281,6 +287,13 @@ class BodyNode<Events extends BodyNodeEvents = BodyNodeEvents> extends PolygonNo
      * @default 0.4
      */
     staticFriction: number;
+
+    /**
+     * The coefficient of air friction
+     * that constantly slows down the object.
+     * @default 0
+     */
+    airFriction: number;
 
     /**
      * The acceptable amount of overlap.
